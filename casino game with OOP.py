@@ -167,7 +167,7 @@ class Player:
         elif choice == 3:
             self.slots()
         elif choice == 4:
-            print("Roulette coming soon!")
+            self.roulette()
         else:
             print("Invalid choice.")
 
